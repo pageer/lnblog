@@ -487,6 +487,7 @@ class WebPages extends BasePages
         $this->getPage()->addPackage('tag-it');
         $this->getPage()->addStylesheet("form.css");
         $this->getPage()->addStylesheet("entry.css");
+        $this->getPage()->addStylesheet("editor.css");
         $this->getPage()->addScript("editor.js");
         $this->getPage()->addScript("upload.js");
         $this->getPage()->addScript("?action=stringjs");
